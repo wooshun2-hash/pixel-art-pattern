@@ -187,6 +187,7 @@ const btnResetPalette = document.getElementById('btn-reset-palette');
 
 const patternCanvas = document.getElementById('pattern-canvas');
 const ctx = patternCanvas.getContext('2d');
+const artboardSheet = document.getElementById('artboard-sheet');
 const originalPreview = document.getElementById('original-preview');
 const emptyState = document.getElementById('empty-state');
 const canvasStatus = document.getElementById('canvas-status');
@@ -689,6 +690,7 @@ function processImage() {
   renderUsedColorsLegend();
 
   emptyState.hidden = true;
+  if (artboardSheet) artboardSheet.hidden = false;
   patternCanvas.hidden = false;
   legendCard.hidden = false;
   btnCenter.disabled = state.positionLocked;
@@ -786,11 +788,14 @@ function renderPatternCanvas() {
 // =========================================================
 function renderUsedColorsLegend() {
   const used = MARKER_PALETTE.filter((c) => state.usedCounts.has(c.id)).sort((a, b) => a.id - b.id);
+  const totalCells = SHEET_COLS * SHEET_ROWS;
   usedColorCount.textContent = used.length;
   btnClearHighlight.hidden = state.highlightedId === null;
   usedColorsList.innerHTML = '';
   used.forEach((color) => {
     const count = state.usedCounts.get(color.id);
+    const pct = Math.max(2, Math.round((count / totalCells) * 100));
+    const barColor = color.isPaper ? '#cbd5e1' : color.hex;
     const chip = document.createElement('button');
     chip.type = 'button';
     chip.className = 'legend-chip' + (state.highlightedId === color.id ? ' active' : '');
@@ -799,8 +804,11 @@ function renderUsedColorsLegend() {
         ${color.id}
       </span>
       <span class="legend-info">
-        <span class="legend-name">${color.name}</span>
-        <span class="legend-count">${count}${T.cellUnit}</span>
+        <span class="legend-name-row">
+          <span class="legend-name">${color.name}</span>
+          <span class="legend-count">${count}${T.cellUnit}</span>
+        </span>
+        <span class="legend-bar"><span class="legend-bar-fill" style="width:${pct}%; background:${barColor}"></span></span>
       </span>
     `;
     chip.addEventListener('click', () => {
@@ -1045,10 +1053,18 @@ document.querySelectorAll('.seg-btn').forEach((btn) => {
 });
 
 function formatSignedPct(v) { return (v > 0 ? '+' : '') + v + '%'; }
+function updateRangeFill(el) {
+  if (!el) return;
+  const min = parseFloat(el.min) || 0;
+  const max = parseFloat(el.max) || 100;
+  const val = parseFloat(el.value) || 0;
+  el.style.setProperty('--pct', `${((val - min) / (max - min)) * 100}%`);
+}
 function syncTuningLabels() {
   satVal.textContent = formatSignedPct(state.saturation);
   conVal.textContent = formatSignedPct(state.contrast);
   briVal.textContent = formatSignedPct(state.brightness);
+  [pixelSlider, satSlider, conSlider, briSlider].forEach(updateRangeFill);
 }
 
 satSlider.addEventListener('input', (e) => { state.saturation = parseInt(e.target.value, 10); syncTuningLabels(); if (state.sourceImage) processImage(); scheduleSaveState(); });
@@ -1064,6 +1080,7 @@ btnResetTuning.addEventListener('click', () => {
 
 pixelSlider.addEventListener('input', (e) => {
   state.artScale = parseInt(e.target.value, 10);
+  updateRangeFill(pixelSlider);
   if (state.sourceImage) processImage();
   else gridSizeBadge.textContent = state.artScale + '%';
   scheduleSaveState();

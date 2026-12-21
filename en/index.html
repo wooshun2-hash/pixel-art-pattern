@@ -6,7 +6,7 @@
   <title>24-Color Marker Pixel Art Studio — ChubbyEdu</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
@@ -14,16 +14,25 @@
     <div class="header-inner">
       <div class="brand-wrap">
         <a id="home-link" class="home-pill" href="https://chubbyedu.com/en/" title="ChubbyEdu Home">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
           <span>ChubbyEdu</span>
         </a>
+        <div class="header-divider" aria-hidden="true"></div>
         <div class="brand">
           <span class="brand-badge" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <rect x="2.5" y="2.5" width="8" height="8" rx="2" fill="currentColor"/>
+              <rect x="13.5" y="2.5" width="8" height="8" rx="2" fill="currentColor" fill-opacity="0.55"/>
+              <rect x="2.5" y="13.5" width="8" height="8" rx="2" fill="currentColor" fill-opacity="0.55"/>
+              <rect x="13.5" y="13.5" width="8" height="8" rx="2" fill="currentColor"/>
+            </svg>
           </span>
-          <div>
-            <h1 data-i18n="title">24-Color Marker Pixel Art Studio</h1>
-            <p class="subtitle" data-i18n="subtitle">Turn any photo into a 34×50 printable pixel art pattern using a 24-color kids' marker palette</p>
+          <div class="brand-text">
+            <div class="brand-title-row">
+              <h1>Marker Pixel Art Studio</h1>
+              <span class="spec-pill">34×50</span>
+            </div>
+            <p class="subtitle">24-color kids' marker printable pattern studio</p>
           </div>
         </div>
       </div>
@@ -34,17 +43,21 @@
           <a href="/en/" class="lang-btn" data-lang-btn="en">EN</a>
         </div>
         <div class="header-actions">
-          <button id="btn-download-sheet" class="btn btn-ghost" data-i18n-title="sheetTip">
-            <span aria-hidden="true">📋</span> <span data-i18n="btnSheet">Blank Sheet</span>
+          <button id="btn-download-sheet" class="btn btn-soft" data-i18n-title="sheetTip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            <span>Blank Sheet</span>
           </button>
           <button id="btn-print" class="btn btn-secondary" disabled data-i18n-title="printTip">
-            <span aria-hidden="true">🖨️</span> <span data-i18n="btnPrint">Print</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            <span>Print</span>
           </button>
           <button id="btn-download-blank" class="btn btn-secondary" disabled data-i18n-title="blankTip">
-            <span aria-hidden="true">📄</span> <span data-i18n="btnBlank">Color-by-Number</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+            <span>Color-by-Number</span>
           </button>
           <button id="btn-download-color" class="btn btn-primary" disabled data-i18n-title="colorTip">
-            <span aria-hidden="true">💾</span> <span data-i18n="btnColor">Save Pattern PNG</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Save Pattern PNG</span>
           </button>
         </div>
       </div>
@@ -56,93 +69,95 @@
       <section class="panel">
         <div class="panel-head">
           <span class="step-dot">1</span>
-          <h2 class="panel-title" data-i18n="step1">Upload Image</h2>
+          <h2 class="panel-title">Upload Image</h2>
         </div>
         <div id="drop-zone" class="drop-zone" tabindex="0" role="button">
           <input type="file" id="file-input" accept="image/*" hidden />
           <div class="drop-zone-content">
-            <div class="upload-circle" aria-hidden="true">🖼️</div>
-            <p class="drop-main" data-i18n="dropMain">Click or drop an image here</p>
-            <p class="drop-sub" data-i18n="dropSub">PNG, JPG, WebP · Converts privately in your browser</p>
+            <div class="upload-icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            </div>
+            <p class="drop-main">Click or drop an image here</p>
+            <p class="drop-sub">PNG · JPG · WebP · Processed privately locally</p>
           </div>
         </div>
         <div class="sample-row">
-          <span class="sample-label" data-i18n="sampleLabel">Try a sample:</span>
-          <button class="chip-btn" data-sample="cat">🐱 <span data-i18n="sampleCat">Cat</span></button>
-          <button class="chip-btn" data-sample="rainbow">🌈 <span data-i18n="sampleRainbow">Rainbow</span></button>
-          <button class="chip-btn" data-sample="flower">🌻 <span data-i18n="sampleFlower">Sunflower</span></button>
+          <span class="sample-label">Samples</span>
+          <button class="chip-btn" data-sample="cat">🐱 Cat</button>
+          <button class="chip-btn" data-sample="rainbow">🌈 Rainbow</button>
+          <button class="chip-btn" data-sample="flower">🌻 Sunflower</button>
         </div>
       </section>
 
       <section class="panel">
         <div class="panel-head">
           <span class="step-dot">2</span>
-          <h2 class="panel-title" data-i18n="step2">Size &amp; Enhancement</h2>
+          <h2 class="panel-title">Size &amp; Enhancement</h2>
         </div>
 
         <div class="control-group">
           <div class="control-header">
-            <label for="pixel-slider" data-i18n="scaleLabel">Drawing Size (Fixed 34×50 Grid)</label>
+            <label for="pixel-slider">Drawing Size (34×50)</label>
             <span id="grid-size-badge" class="badge">90%</span>
           </div>
-          <input type="range" id="pixel-slider" min="20" max="300" value="90" step="5" />
+          <input type="range" id="pixel-slider" class="styled-range" min="20" max="300" value="90" step="5" />
           <div class="slider-labels">
-            <span data-i18n="scaleMin">Small (20%)</span>
-            <span data-i18n="scaleMid">Fit (100%)</span>
-            <span data-i18n="scaleMax">Zoom (300%)</span>
+            <span>20%</span>
+            <span>Fit 100%</span>
+            <span>Zoom 300%</span>
           </div>
         </div>
 
         <div class="control-group">
           <div class="control-header">
-            <label data-i18n="modeLabel">Conversion Style</label>
+            <label>Conversion Style</label>
           </div>
           <div class="segmented segmented-3" role="group">
-            <button type="button" class="seg-btn active" data-sample-mode="illust" data-i18n="modeIllust">🎨 Illustrate</button>
-            <button type="button" class="seg-btn" data-sample-mode="area" data-i18n="modePhoto">📷 Photo</button>
-            <button type="button" class="seg-btn" data-sample-mode="sharp" data-i18n="modeSharp">✨ Cartoon</button>
+            <button type="button" class="seg-btn active" data-sample-mode="illust">🎨 Illustrate</button>
+            <button type="button" class="seg-btn" data-sample-mode="area">📷 Photo</button>
+            <button type="button" class="seg-btn" data-sample-mode="sharp">✨ Cartoon</button>
           </div>
         </div>
 
         <div class="tuning-box">
           <div class="tuning-header">
-            <span class="tuning-title" data-i18n="tuningTitle">Color Tuning</span>
-            <button type="button" id="btn-reset-tuning" class="text-btn" data-i18n="reset">Reset</button>
+            <span class="tuning-title">Color Tuning</span>
+            <button type="button" id="btn-reset-tuning" class="text-btn">Reset</button>
           </div>
           <div class="mini-slider">
-            <label for="sat-slider"><span data-i18n="vibrance">Vibrance</span> <span id="sat-val">+15%</span></label>
-            <input type="range" id="sat-slider" min="-40" max="80" value="15" step="5" />
+            <label for="sat-slider"><span>Vibrance</span><span id="sat-val">+15%</span></label>
+            <input type="range" id="sat-slider" class="styled-range" min="-40" max="80" value="15" step="5" />
           </div>
           <div class="mini-slider">
-            <label for="con-slider"><span data-i18n="contrast">Contrast</span> <span id="con-val">0%</span></label>
-            <input type="range" id="con-slider" min="-40" max="60" value="0" step="5" />
+            <label for="con-slider"><span>Contrast</span><span id="con-val">0%</span></label>
+            <input type="range" id="con-slider" class="styled-range" min="-40" max="60" value="0" step="5" />
           </div>
           <div class="mini-slider">
-            <label for="bri-slider"><span data-i18n="brightness">Brightness</span> <span id="bri-val">0%</span></label>
-            <input type="range" id="bri-slider" min="-40" max="40" value="0" step="5" />
+            <label for="bri-slider"><span>Brightness</span><span id="bri-val">0%</span></label>
+            <input type="range" id="bri-slider" class="styled-range" min="-40" max="40" value="0" step="5" />
           </div>
         </div>
 
         <div class="toggle-list">
-          <label class="toggle-item">
-            <input type="checkbox" id="opt-edge" checked />
-            <span data-i18n="optEdge">Preserve outlines &amp; facial details</span>
+          <label class="switch-row">
+            <span class="switch-label">Preserve outlines &amp; facial details</span>
+            <span class="switch"><input type="checkbox" id="opt-edge" checked /><span class="switch-track"></span></span>
           </label>
-          <label class="toggle-item">
-            <input type="checkbox" id="opt-grid" checked />
-            <span data-i18n="optGrid">Show grid lines</span>
+          <label class="switch-row">
+            <span class="switch-label">Show grid lines</span>
+            <span class="switch"><input type="checkbox" id="opt-grid" checked /><span class="switch-track"></span></span>
           </label>
-          <label class="toggle-item">
-            <input type="checkbox" id="opt-numbers" />
-            <span data-i18n="optNumbers">Show color numbers in cells</span>
+          <label class="switch-row">
+            <span class="switch-label">Show color numbers in cells</span>
+            <span class="switch"><input type="checkbox" id="opt-numbers" /><span class="switch-track"></span></span>
           </label>
-          <label class="toggle-item">
-            <input type="checkbox" id="opt-outline" />
-            <span data-i18n="optOutline">Color-by-number preview (blank)</span>
+          <label class="switch-row">
+            <span class="switch-label">Color-by-number preview</span>
+            <span class="switch"><input type="checkbox" id="opt-outline" /><span class="switch-track"></span></span>
           </label>
-          <label class="toggle-item">
-            <input type="checkbox" id="opt-dither" />
-            <span data-i18n="optDither">Smooth color blending (dither)</span>
+          <label class="switch-row">
+            <span class="switch-label">Smooth color blending (dither)</span>
+            <span class="switch"><input type="checkbox" id="opt-dither" /><span class="switch-track"></span></span>
           </label>
         </div>
       </section>
@@ -151,11 +166,11 @@
         <div class="panel-title-row">
           <div class="panel-head">
             <span class="step-dot">3</span>
-            <h2 class="panel-title" data-i18n="step3">24-Color Marker Palette</h2>
+            <h2 class="panel-title">24-Color Marker Palette</h2>
           </div>
-          <button id="btn-reset-palette" class="text-btn" data-i18n="selectAll">Select All</button>
+          <button id="btn-reset-palette" class="text-btn">Select All</button>
         </div>
-        <p class="panel-hint" data-i18n="paletteHint">Click any marker to turn it off if you don't have it. (Min 2)</p>
+        <p class="panel-hint">Click any marker to exclude it if unavailable (min 2)</p>
         <div id="palette-grid" class="palette-grid" role="group"></div>
       </section>
     </aside>
@@ -164,7 +179,8 @@
       <div class="canvas-card">
         <div class="canvas-toolbar">
           <div class="canvas-status-wrap">
-            <div class="canvas-status" id="canvas-status" data-i18n="statusIdle">Upload an image to generate your 34×50 pattern</div>
+            <span class="status-dot" aria-hidden="true"></span>
+            <div class="canvas-status" id="canvas-status">Upload an image to generate your 34×50 pattern</div>
             <span id="save-badge" class="save-badge" hidden>💾 Saved locally</span>
           </div>
           <div class="toolbar-actions">
@@ -172,30 +188,32 @@
               <input type="checkbox" id="opt-lock" />
               <span>🔒 Lock Position</span>
             </label>
-            <button id="btn-center" class="btn-mini" disabled data-i18n="btnCenter">🎯 Center</button>
-            <button id="btn-compare" class="btn-mini" disabled data-i18n="btnCompare">👀 Compare</button>
-            <button id="btn-clear-save" class="btn-mini" hidden title="Clear locally saved session">🗑️ Reset</button>
+            <button id="btn-center" class="btn-mini" disabled>🎯 Center</button>
+            <button id="btn-compare" class="btn-mini" disabled>👀 Compare</button>
+            <button id="btn-clear-save" class="btn-mini btn-mini-danger" hidden title="Clear locally saved session">🗑️ Reset</button>
           </div>
         </div>
 
         <div class="canvas-stage" id="canvas-stage">
           <div id="empty-state" class="empty-state">
             <div class="empty-illustration">🎨</div>
-            <p class="empty-title" data-i18n="emptyTitle">Ready to create a pixel art pattern?</p>
-            <p class="empty-desc" data-i18n="emptyDesc">Upload a photo or pick a sample on the left.</p>
+            <p class="empty-title">Ready to create a pixel art pattern?</p>
+            <p class="empty-desc">Upload a photo or pick a sample on the left to get started.</p>
           </div>
-          <canvas id="pattern-canvas" hidden></canvas>
-          <img id="original-preview" alt="Original image" hidden />
+          <div class="artboard-sheet" id="artboard-sheet" hidden>
+            <canvas id="pattern-canvas" hidden></canvas>
+            <img id="original-preview" alt="Original image" hidden />
+          </div>
         </div>
       </div>
 
       <div class="legend-card" id="legend-card" hidden>
         <div class="legend-header">
           <div>
-            <h3 class="legend-title"><span data-i18n="legendTitle">Markers Used</span> (<span id="used-color-count">0</span><span data-i18n="colorUnit"> colors</span>)</h3>
-            <p class="legend-hint" data-i18n="legendHint">Click a color to highlight its cells on the grid</p>
+            <h3 class="legend-title">Markers Used <span class="legend-count-pill"><span id="used-color-count">0</span> colors</span></h3>
+            <p class="legend-hint">Click any marker card to highlight its cells on the artboard</p>
           </div>
-          <button id="btn-clear-highlight" class="text-btn" hidden data-i18n="clearHighlight">Clear</button>
+          <button id="btn-clear-highlight" class="text-btn" hidden>Clear</button>
         </div>
         <div id="used-colors-list" class="used-colors-list"></div>
       </div>
