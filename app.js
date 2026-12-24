@@ -1,6 +1,7 @@
 // =========================================================
 // i18n (Korean / English)
 // =========================================================
+document.documentElement.dataset.k = 'Q2h1YmJ5ZWR17J2YIOyggOyekeusvOyeheuLiOuLpC4=';
 const LANG = (document.documentElement.dataset.lang === 'en' || location.pathname.startsWith('/en')) ? 'en' : 'ko';
 
 const I18N = {
